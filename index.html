@@ -3,34 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Website demos by Noetic Laboratories</title>
-<meta name="description" content="Clickable website demos for small businesses: a bridal studio, a boutique and a home bakery, each with the owner's view.">
+<title>Website demos for small businesses | Noetic Laboratories</title>
+<meta name="description" content="Clickable website demos for small businesses in Tamil Nadu and North India. Try each one as a customer, then open the owner's view.">
 <style>
-  :root { color-scheme: light; --ink:#1d1b19; --muted:#5f5a54; --line:#e6e0d8; --bg:#faf7f2; }
+  :root { color-scheme: light; --ink:#1b1916; --muted:#5d574f; --line:#e4ddd2; --bg:#f7f4ee; --card:#fff; }
   * { box-sizing: border-box; }
   body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
-  main { max-width: 640px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
-  h1 { font-size: 1.6rem; margin: 0 0 .4rem; }
-  p { color: var(--muted); margin: 0 0 1.5rem; }
-  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .8rem; }
-  a.card { display:block; padding: 1rem 1.1rem; background:#fff; border:1px solid var(--line); border-radius: 12px; color: inherit; text-decoration: none; }
+  main { max-width: 720px; margin: 0 auto; padding: 2.25rem 1.1rem 3rem; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .5rem; }
+  .lead { color: var(--muted); margin: 0 0 1.6rem; }
+  h2 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 1.6rem 0 .6rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+  @media (min-width: 640px) { ul { grid-template-columns: 1fr 1fr; } }
+  a.card { display:flex; flex-direction:column; gap:.2rem; min-height: 100%; padding: 1rem 1.1rem; background:var(--card); border:1px solid var(--line); border-radius: 12px; color: inherit; text-decoration: none; }
   a.card:hover, a.card:focus-visible { border-color: var(--ink); outline: none; }
-  a.card strong { display:block; font-size: 1.05rem; }
-  a.card span { color: var(--muted); font-size: .95rem; }
-  footer { margin-top: 2rem; font-size: .95rem; color: var(--muted); }
-  footer a { color: var(--ink); }
+  a.card strong { font-size: 1.02rem; }
+  a.card span { color: var(--muted); font-size: .94rem; }
+  a.card em { font-style: normal; font-size: .82rem; color: var(--ink); opacity: .7; }
+  .how { margin: 0; padding: 1rem 1.1rem; border-radius: 12px; background: #fff; border: 1px dashed var(--line); color: var(--muted); font-size: .95rem; }
+  footer { margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: .95rem; color: var(--muted); }
+  footer a { color: var(--ink); font-weight: 600; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Website demos</h1>
-  <p>Each demo is a sample business. Try it as a customer, then open the owner's view to see what the owner receives.</p>
+  <h1>Website demos for small businesses</h1>
+  <p class="lead">Each demo is a sample business with a full customer site and the owner's app behind it. Your own site is built around your products and the way you take orders.</p>
+  <p class="how">How to try one: place an order or booking as a customer, then tap <strong>Owner</strong> at the top to see it arrive, change its status, and track it again as the customer.</p>
+
+  <h2>Bookings by date</h2>
   <ul>
-    <li><a class="card" href="salon/"><strong>Bridal makeup studio, Chennai</strong><span>Packages, date check, advance to block the date</span></a></li>
-    <li><a class="card" href="boutique/"><strong>Boutique, Jaipur</strong><span>Shop with sizes and checkout, outfit rental by date</span></a></li>
-    <li><a class="card" href="bakery/"><strong>Home bakery, Coimbatore</strong><span>Cake builder, delivery slots, advance or full payment</span></a></li>
+    <li><a class="card" href="salon/"><strong>Bridal makeup and salon</strong><span>Packages, date check, trial, advance to block the date, salon slots</span><em>Chennai · English / Tamil</em></a></li>
+    <li><a class="card" href="events/"><strong>Event decor</strong><span>Themes by occasion, add-ons, venue travel charge, advance, day plan for the team</span><em>Madurai · English / Tamil</em></a></li>
+    <li><a class="card" href="photo/"><strong>Photography studio</strong><span>Portfolio, package builder, date booking, editing progress, client album selection</span><em>Trichy · English / Tamil</em></a></li>
+    <li><a class="card" href="clinic/"><strong>Clinic</strong><span>Treatments, doctor slots, home visits, my appointments, reschedule</span><em>Chennai · English / Tamil</em></a></li>
   </ul>
-  <footer>Made by Noetic Laboratories, Chennai. Want a site like this for your business? <a href="https://www.instagram.com/i.mtheoneuthink/">Message Louis on Instagram</a>.</footer>
+
+  <h2>Shops and orders</h2>
+  <ul>
+    <li><a class="card" href="boutique/"><strong>Boutique and outfit rental</strong><span>Catalogue with sizes, checkout, rent by date, stitching, order tracking</span><em>Jaipur · English / Hindi</em></a></li>
+    <li><a class="card" href="bakery/"><strong>Home bakery</strong><span>Cake builder, delivery slots and areas, daily capacity, order tracking</span><em>Coimbatore · English / Tamil</em></a></li>
+    <li><a class="card" href="mobile/"><strong>Mobile phone shop</strong><span>New and used phones, EMI and exchange estimate, reserve for pickup, repairs</span><em>Coimbatore · English / Tamil</em></a></li>
+  </ul>
+
+  <h2>Enquiries, quotes and classes</h2>
+  <ul>
+    <li><a class="card" href="interiors/"><strong>Modular kitchens and interiors</strong><span>Kitchen estimator, site visit booking, design approval, project timeline</span><em>Jaipur · English / Hindi</em></a></li>
+    <li><a class="card" href="coaching/"><strong>Coaching institute</strong><span>Batches with seats, demo class, enrolment with instalments, parent portal</span><em>Lucknow · English / Hindi</em></a></li>
+  </ul>
+
+  <footer>Made by Noetic Laboratories, Chennai. Websites start at &#8377;5,000 plus the domain, and go live in about 7 days. <a href="https://www.instagram.com/i.mtheoneuthink/">Message Louis on Instagram</a></footer>
 </main>
 </body>
 </html>

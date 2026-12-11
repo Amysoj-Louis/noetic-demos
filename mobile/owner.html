@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FullBar Mobiles: owner's view (demo)</title>
+<meta name="description" content="Demo: what the owner of a mobile shop sees. Orders, pickups, stock, used phones, exchanges, repairs and reports.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/owner.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="obar">
+  <div class="obar__in">
+    <span class="obar__logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <div class="obar__t"><b>FullBar Mobiles</b><span id="obarDate">Owner</span></div>
+    <a class="obar__site" href="index.html">Open site</a>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<nav class="otabs" aria-label="Owner sections">
+  <a href="#/today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20h-5v-5H9v5H4z"/></svg><span>Today</span></a>
+  <a href="#/orders" data-tab="orders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h4"/></svg><span>Orders</span><i class="otabs__n" id="nOrders" hidden></i></a>
+  <a href="#/stock" data-tab="stock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>Stock</span><i class="otabs__n" id="nStock" hidden></i></a>
+  <a href="#/repairs" data-tab="repairs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5a4.5 4.5 0 0 0-5.7 5.7l-6 6a1.8 1.8 0 0 0 2.5 2.5l6-6a4.5 4.5 0 0 0 5.7-5.7l-2.7 2.7-2.4-.4-.4-2.4z"/></svg><span>Repairs</span><i class="otabs__n" id="nRepairs" hidden></i></a>
+  <a href="#/more" data-tab="more"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>More</span><i class="otabs__n" id="nMore" hidden></i></a>
+</nav>
+
+<dialog class="osheet" id="sheet" aria-labelledby="sheetTitle"></dialog>
+<div class="otoast" id="otoast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/owner.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="FullBar Mobiles" data-trade="mobile shops" data-view="owner" data-customer="index.html" data-owner="owner.html" data-try="Pick a phone, add it to the cart and reserve it with the booking amount"></script>
+</body>
+</html>

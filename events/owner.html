@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Owner's view | Thoranam Decor Studio (sample)</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0F4C4C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Hind+Madurai:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="owner.css?v=13">
+</head>
+<body class="ow">
+<a class="skip" href="#ow">Skip to content</a>
+<header class="ow-head on-dark">
+  <div class="in">
+    <div class="ttl"><small>Thoranam Decor Studio</small><b id="ow-title">Today</b></div>
+    <a class="newbtn" id="ow-new" href="#/bookings?f=new" hidden>New <i id="ow-new-n">0</i></a>
+  </div>
+  <div class="bunting" aria-hidden="true"></div>
+</header>
+
+<main class="ow-main" id="ow" tabindex="-1"></main>
+
+<nav class="ow-tabs" aria-label="Owner sections">
+  <ul>
+    <li><a href="#/today" data-tab="today"><span class="ico i-today" aria-hidden="true"></span>Today</a></li>
+    <li><a href="#/bookings" data-tab="bookings"><span class="ico i-book" aria-hidden="true"></span>Bookings<span class="badge" id="tab-badge" hidden></span></a></li>
+    <li><a href="#/calendar" data-tab="calendar"><span class="ico i-cal" aria-hidden="true"></span>Calendar</a></li>
+    <li><a href="#/customers" data-tab="customers"><span class="ico i-cust" aria-hidden="true"></span>Customers</a></li>
+    <li><a href="#/more" data-tab="more"><span class="ico i-more" aria-hidden="true"></span>More</a></li>
+  </ul>
+</nav>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sh-title"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js?v=13"></script>
+<script src="owner.js?v=13"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="Thoranam Decor Studio" data-trade="event decorators" data-view="owner" data-customer="index.html" data-owner="owner.html" data-try="Pick a theme and a free date, then pay the 30% advance"></script>
+</body>
+</html>

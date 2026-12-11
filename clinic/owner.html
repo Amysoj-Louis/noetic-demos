@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Front desk: Neythal Physio &amp; Dental (demo owner view)</title>
+<meta name="description" content="Demo owner view: today's appointments per doctor, week calendar, patients, fees, hours, leave and reports for a sample clinic in Velachery.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17303B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="owner.css">
+</head>
+<body class="owner">
+<a class="skip" href="#o-view">Skip to content</a>
+<header class="o-head">
+  <div class="o-head-in">
+    <span class="o-mark" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2 2.5 2 4.5 2"/><path d="M3 18c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2 2.5 2 4.5 2"/><path d="M12 4.5c-1.6 1.7-2.4 3.4-2.4 5"/><path d="M12 4.5c1.6 1.7 2.4 3.4 2.4 5"/></svg></span>
+    <div class="o-title"><b>Neythal front desk</b><span id="o-date"></span></div>
+    <a class="o-site" href="index.html">Website</a>
+  </div>
+</header>
+
+<main id="o-view" tabindex="-1"></main>
+
+<nav class="o-tabs" aria-label="Sections" id="o-tabs"></nav>
+<dialog class="sheet" id="sheet" closedby="any" aria-labelledby="sheetTitle"></dialog>
+<div class="note-toast" id="noteToast" role="status" aria-live="polite" popover="manual"></div>
+
+<script src="data.js"></script>
+<script src="owner.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="Neythal Physio &amp; Dental" data-trade="clinics" data-view="owner" data-customer="index.html" data-owner="owner.html" data-try="Pick a treatment and a free 30-minute slot, then confirm the appointment"></script>
+</body>
+</html>

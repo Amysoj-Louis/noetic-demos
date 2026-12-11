@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neythal Physio &amp; Dental, Velachery (demo website)</title>
+<meta name="description" content="Demo website: a physiotherapy and dental clinic in Velachery, Chennai. See free 30-minute slots for each doctor, book a clinic or home visit, and manage appointments online.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E7C66">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;family=Noto+Sans+Tamil:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#/" aria-label="Neythal Physio and Dental, home">
+      <span class="brand-mark" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2 2.5 2 4.5 2"/><path d="M3 18c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2 2.5 2 4.5 2"/><path d="M12 4.5c-1.6 1.7-2.4 3.4-2.4 5"/><path d="M12 4.5c1.6 1.7 2.4 3.4 2.4 5"/></svg></span>
+      <span class="brand-txt"><b>Neythal</b><small data-i="brandSub">Physio &amp; Dental &middot; Velachery</small></span>
+    </a>
+    <button class="lang" type="button" id="langBtn" aria-label="Switch to Tamil"><span lang="ta">தமிழ்</span></button>
+    <button class="iconbtn menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="nav" class="nav" aria-label="Main"><ul id="navList"></ul></nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"><div id="view"></div></main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <b>Neythal Physio &amp; Dental</b>
+      <p>Vijaya Nagar, Velachery, Chennai 600042 <span class="tag">sample address</span></p>
+      <p>Mon to Sat. Sunday closed.</p>
+    </div>
+    <ul id="footNav" class="foot-nav"></ul>
+  </div>
+</footer>
+
+<div class="actbar" id="actbar"></div>
+<dialog class="sheet" id="dlg" closedby="any" aria-labelledby="dlgTitle"></dialog>
+<div class="note-toast" id="noteToast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="Neythal Physio &amp; Dental" data-trade="clinics" data-view="customer" data-customer="index.html" data-owner="owner.html" data-try="Pick a treatment and a free 30-minute slot, then confirm the appointment"></script>
+</body>
+</html>

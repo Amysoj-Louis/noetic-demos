@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maap studio (owner)</title>
+<meta name="description" content="Owner's view of the Maap Kitchens & Interiors demo: leads pipeline, measurement calendar, projects, rates, customers and reports.">
+<meta name="theme-color" content="#262321">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display&amp;display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="owner.css">
+</head>
+<body class="own">
+<a class="skip" href="#view">Skip to content</a>
+<header class="oh">
+  <div class="oh-in">
+    <div><p class="oh-k"><span class="brand-o">maap</span> studio</p><h1 id="ohTitle" tabindex="-1">Today</h1></div>
+    <p class="oh-date" id="ohDate"></p>
+  </div>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" aria-label="Owner sections">
+  <a href="#/today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg><span>Today</span></a>
+  <a href="#/leads" data-tab="leads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h5v16H3zM10 4h5v10h-5zM17 4h4v6h-4z"/></svg><span>Leads</span></a>
+  <a href="#/visits" data-tab="visits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18M5 18V9M19 18V9M3 9h18M8 6h8"/><path d="M9 12h6"/></svg><span>Visits</span></a>
+  <a href="#/projects" data-tab="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12zM9 20v-6h6v6"/></svg><span>Projects</span></a>
+  <a href="#/more" data-tab="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>More</span></a>
+</nav>
+<div class="otoast" id="otoast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="owner.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="Maap Kitchens &amp; Interiors" data-trade="interior designers and modular kitchen makers" data-view="owner" data-customer="index.html" data-owner="owner.html" data-try="Estimate a kitchen, then book a free measurement visit"></script>
+</body>
+</html>

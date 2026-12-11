@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FullBar Mobiles, Gandhipuram | New phones, certified used phones, repairs</title>
+<meta name="description" content="Demo website: a multi-brand mobile shop in Gandhipuram, Coimbatore. New and certified used phones, accessories, EMI, exchange and repairs.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+
+<header class="head" id="head">
+  <div class="head__row">
+    <a class="logo" href="#/" aria-label="FullBar Mobiles home">
+      <span class="logo__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="logo__word">FullBar<small>Mobiles</small></span>
+    </a>
+    <button class="lang" type="button" id="langBtn" lang="ta" aria-label="Switch to Tamil">தமிழ்</button>
+    <a class="cartbtn" href="#/cart" id="cartBtn" aria-label="Cart, 0 items">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+      <span class="cartbtn__n" id="cartCount">0</span>
+    </a>
+  </div>
+  <nav class="tabs" aria-label="Main" id="mainNav">
+    <a href="#/shop/new" data-nav="new" data-i18n="nav_phones">Phones</a>
+    <a href="#/shop/used" data-nav="used" data-i18n="nav_used">Used</a>
+    <a href="#/shop/acc" data-nav="acc" data-i18n="nav_acc">Accessories</a>
+    <a href="#/repair/1" data-nav="repair" data-i18n="nav_repair">Repairs</a>
+    <a href="#/exchange" data-nav="exchange" data-i18n="nav_exchange">Exchange</a>
+    <a href="#/track" data-nav="track" data-i18n="nav_track">Track</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <p class="foot__logo">FullBar<span>Mobiles</span></p>
+      <p data-i18n="foot_tag">New, certified used and repaired phones. Gandhipuram, Coimbatore.</p>
+      <p class="foot__small" data-i18n="sample_addr">Sample address: 100 Feet Road, Gandhipuram, Coimbatore 641012</p>
+      <p class="foot__small" id="footHours"></p>
+    </div>
+    <nav aria-label="Shop">
+      <h2 data-i18n="foot_shop">Shop</h2>
+      <a href="#/shop/new" data-i18n="cat_new">New phones</a>
+      <a href="#/shop/used" data-i18n="cat_used">Certified used</a>
+      <a href="#/shop/acc" data-i18n="cat_acc">Accessories</a>
+      <a href="#/exchange" data-i18n="nav_exchange">Exchange</a>
+    </nav>
+    <nav aria-label="Help">
+      <h2 data-i18n="foot_help">Help</h2>
+      <a href="#/repair/1" data-i18n="cat_repair">Repairs</a>
+      <a href="#/track" data-i18n="nav_track">Track</a>
+      <a href="#/about" data-i18n="nav_about">About</a>
+      <a href="#/help" data-i18n="nav_help">FAQ and policies</a>
+    </nav>
+  </div>
+</footer>
+
+<button class="wa" type="button" id="waBtn" aria-label="Chat on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+</button>
+<dialog class="sheet" id="waDialog" aria-labelledby="waTitle">
+  <h2 id="waTitle" data-i18n="wa_title">WhatsApp</h2>
+  <p data-i18n="wa_note">On your own site this opens your WhatsApp.</p>
+  <p class="muted" data-i18n="wa_msg">The chat would start with:</p>
+  <p class="bubble" id="waText"></p>
+  <form method="dialog"><button class="btn btn--primary btn--block" data-i18n="ok">OK</button></form>
+</dialog>
+<dialog class="sheet sheet--filters" id="filterDialog" aria-labelledby="filterTitle"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/site.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="FullBar Mobiles" data-trade="mobile shops" data-view="customer" data-customer="index.html" data-owner="owner.html" data-try="Pick a phone, add it to the cart and reserve it with the booking amount"></script>
+</body>
+</html>

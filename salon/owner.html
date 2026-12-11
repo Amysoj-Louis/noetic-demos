@@ -3,73 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Owner's view: Ilavam Bridal Studio (demo)</title>
+<title>Studio app: Ilavam Bridal Studio (demo)</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#5a1626">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@600&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="owner.css">
 </head>
 <body class="owner">
 
-<div class="demo-bar" role="note">
-  <p>Demo website by Noetic Laboratories. Ilavam Bridal Studio is a sample business.</p>
-  <a href="index.html">See the customer site</a>
-</div>
-
-<header class="site-head owner-head">
-  <a class="brand" href="index.html" aria-label="Ilavam Bridal Studio, customer site">
-    <span class="brand-mark" aria-hidden="true">I</span>
-    <span class="brand-name">Ilavam<small>Owner's view</small></span>
+<header class="app-head">
+  <a class="app-brand" href="#/today" aria-label="Ilavam studio app, today">
+    <span class="brand-mark" aria-hidden="true">இ</span>
+    <span class="app-name"><b>Ilavam</b><small>Studio app</small></span>
   </a>
-  <p class="owner-date" id="owner-date"></p>
+  <p class="app-date" id="app-date"></p>
 </header>
 
-<main class="owner-main">
-  <section aria-labelledby="ov-title" class="owner-intro">
-    <h1 id="ov-title">Bookings</h1>
-    <p>Every booking made on your site lands here with the advance already paid. Nothing to chase in DMs.</p>
-  </section>
+<main id="view" class="app-main" tabindex="-1"></main>
 
-  <section class="stats" aria-label="Summary">
-    <div class="stat"><p class="stat-n" id="st-count">0</p><p class="stat-l">Upcoming bookings</p></div>
-    <div class="stat"><p class="stat-n" id="st-adv">0</p><p class="stat-l">Advances received</p></div>
-    <div class="stat"><p class="stat-n" id="st-bal">0</p><p class="stat-l">Balance due on event days</p></div>
-    <div class="stat"><p class="stat-n" id="st-pend">0</p><p class="stat-l">Awaiting advance</p></div>
-  </section>
+<nav class="tabbar" aria-label="Studio app">
+  <a href="#/today" data-tab="today">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></g></svg>
+    <span>Today</span><b class="badge" id="badge-today" hidden></b>
+  </a>
+  <a href="#/bookings" data-tab="bookings">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 15h5"/></g></svg>
+    <span>Bookings</span><b class="badge" id="badge-bookings" hidden></b>
+  </a>
+  <a href="#/calendar" data-tab="calendar">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></svg>
+    <span>Calendar</span>
+  </a>
+  <a href="#/clients" data-tab="clients">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 20c.5-3.4 3-5.5 6-5.5s5.5 2.1 6 5.5M15.5 5.6a3 3 0 0 1 0 5.8M17.5 14.8c1.9.7 3.1 2.6 3.5 5.2"/></g></svg>
+    <span>Clients</span>
+  </a>
+  <a href="#/more" data-tab="more">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></g></svg>
+    <span>More</span>
+  </a>
+</nav>
 
-  <div class="owner-grid">
-    <section class="panel" aria-labelledby="list-title">
-      <div class="panel-head">
-        <h2 id="list-title">Incoming bookings</h2>
-        <div class="seg" role="group" aria-label="Filter bookings">
-          <button type="button" aria-pressed="true" data-f="all">All</button>
-          <button type="button" aria-pressed="false" data-f="pending">Awaiting advance</button>
-        </div>
-      </div>
-      <ul class="bk-list" id="bk-list"></ul>
-    </section>
-
-    <section class="panel" aria-labelledby="cal-title">
-      <div class="panel-head">
-        <h2 id="cal-title">Booked dates</h2>
-      </div>
-      <div class="legend-keys" aria-hidden="true"><span class="key key-booked">Booked</span><span class="key key-blocked">Blocked by you</span><span class="key key-open">Open</span></div>
-      <div class="cal cal-owner" id="owner-cal"></div>
-      <p class="help" id="cal-help">Tap an open date to block it (leave, personal day). Tap it again to open it. Customers see a blocked date as taken straight away.</p>
-      <p class="picked" id="cal-status" role="status"></p>
-    </section>
-  </div>
-
-  <p class="demo-note owner-note"><strong>Demo:</strong> sample rows plus any booking you made on the customer site in this browser. <button type="button" class="link-btn" id="reset">Clear my demo bookings</button></p>
-</main>
-
-<footer class="site-foot">
-  <p>Want a site like this for your business? <a href="https://www.instagram.com/i.mtheoneuthink/" rel="noopener" target="_blank">Message Louis on Instagram</a></p>
-</footer>
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title"><div class="sheet-in" id="sheet-in"></div></dialog>
+<p class="app-toast" id="app-toast" role="status" aria-live="polite"></p>
+<div class="chart-tip" id="chart-tip" aria-hidden="true" hidden></div>
 
 <script src="shared.js"></script>
 <script src="owner.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="Ilavam Bridal Studio" data-trade="makeup artists and salons" data-view="owner" data-customer="index.html" data-owner="owner.html" data-try="Pick a package and a date, then pay the advance"></script>
 </body>
 </html>

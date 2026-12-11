@@ -4,278 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ilavam Bridal Studio, Anna Nagar (demo website)</title>
-<meta name="description" content="Demo website: bridal makeup, airbrush, reception looks, saree draping and mehendi in Anna Nagar, Chennai. Check your date and block it online.">
+<meta name="description" content="Demo website: bridal makeup, airbrush, reception looks, saree draping, mehendi and a salon menu in Anna Nagar, Chennai. Check your date, book a trial or a salon slot, pay the advance online.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#5a1626">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Serif+Tamil:wght@500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-<div class="demo-bar" role="note">
-  <p>Demo website by Noetic Laboratories. Ilavam Bridal Studio is a sample business.</p>
-  <a href="owner.html">See the owner's view</a>
-</div>
+<body class="site">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
 
 <header class="site-head">
-  <a class="brand" href="#top" aria-label="Ilavam Bridal Studio, home">
-    <span class="brand-mark" aria-hidden="true">I</span>
-    <span class="brand-name">Ilavam<small>Bridal Studio</small></span>
+  <a class="brand" href="#/" aria-label="Ilavam Bridal Studio, home">
+    <span class="brand-mark" aria-hidden="true">இ</span>
+    <span class="brand-name">Ilavam<small data-t="brand_sub">Bridal Studio</small></span>
   </a>
-  <nav class="site-nav" aria-label="Sections">
-    <a href="#packages">Packages</a>
-    <a href="#work">Work</a>
-    <a href="#faq">FAQ</a>
-  </nav>
-  <button type="button" class="btn btn-small" data-book>Book</button>
+  <nav class="site-nav" id="site-nav" aria-label="Main"></nav>
+  <div class="head-actions">
+    <button type="button" class="lang-btn" id="lang-btn" lang="ta" aria-label="Switch to Tamil">தமிழ்</button>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span data-t="menu">Menu</span>
+    </button>
+  </div>
+  <div class="menu-panel" id="menu-panel" hidden>
+    <nav id="menu-nav" aria-label="Main"><ul id="menu-links"></ul></nav>
+    <a class="btn btn-primary btn-block" href="#/book/1" data-t="cta_date">Check your date</a>
+  </div>
 </header>
 
-<main id="top">
+<main id="main" tabindex="-1"></main>
 
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-media">
-    <img src="https://images.unsplash.com/photo-1783495679231-bf9dc5d4a90f?w=800&q=70&auto=format" width="800" height="1000"
-      alt="Bride with jasmine and red flowers in her hair, gold jewellery and soft bridal makeup" fetchpriority="high">
-  </div>
-  <div class="hero-copy">
-    <p class="eyebrow">Bridal makeup and hair &middot; Anna Nagar, Chennai</p>
-    <h1 id="hero-title">Your muhurtham look, <em>done calmly.</em></h1>
-    <p class="lede">HD and airbrush bridal makeup, reception looks, saree draping and mehendi. At our Anna Nagar studio, or at your venue anywhere in Chennai.</p>
-    <div class="hero-actions">
-      <button type="button" class="btn btn-primary" data-book>Check your date</button>
-      <a class="btn btn-ghost" href="#packages">See packages</a>
-    </div>
-    <p class="hero-note">Pick a package and date, pay a 30% advance, and your date is blocked. No back and forth.</p>
-  </div>
-</section>
-
-<section class="steps" aria-labelledby="steps-title">
-  <h2 id="steps-title" class="visually-hidden">How booking works</h2>
-  <ol>
-    <li><span class="step-n">1</span><div><strong>Pick a package</strong><p>Prices are listed below, all inclusive.</p></div></li>
-    <li><span class="step-n">2</span><div><strong>See open dates</strong><p>Booked dates are already marked on the calendar.</p></div></li>
-    <li><span class="step-n">3</span><div><strong>Block your date</strong><p>A 30% advance by UPI or card holds it for you.</p></div></li>
-  </ol>
-</section>
-
-<section id="packages" class="section" aria-labelledby="packages-title">
-  <div class="section-head">
-    <p class="eyebrow">Packages</p>
-    <h2 id="packages-title">Clear prices, before you message</h2>
-  </div>
-  <div class="pkg-list">
-    <article class="pkg pkg-feature">
-      <div class="pkg-top"><h3>Bridal HD makeup</h3><p class="price">&#8377;18,000</p></div>
-      <p>For the muhurtham. Hairstyle with flowers, saree draping and jewellery setting included.</p>
-      <ul><li>HD products, skin prep</li><li>Touch-up kit for the day</li><li>Optional trial</li></ul>
-      <button type="button" class="btn btn-primary" data-book="hd">Book Bridal HD</button>
-    </article>
-    <article class="pkg">
-      <div class="pkg-top"><h3>Bridal airbrush makeup</h3><p class="price">&#8377;25,000</p></div>
-      <p>A light, even finish for a long day and close-up photos. Hair, draping and jewellery setting included.</p>
-      <button type="button" class="btn btn-outline" data-book="airbrush">Book airbrush</button>
-    </article>
-    <article class="pkg">
-      <div class="pkg-top"><h3>Engagement or reception</h3><p class="price">&#8377;12,000</p></div>
-      <p>Evening glam or a soft look for the stage, with hairstyle and draping.</p>
-      <button type="button" class="btn btn-outline" data-book="reception">Book this look</button>
-    </article>
-    <article class="pkg">
-      <div class="pkg-top"><h3>Party makeup</h3><p class="price">&#8377;4,500</p></div>
-      <p>For family, bridesmaids and functions. Simple hairstyle included.</p>
-      <button type="button" class="btn btn-outline" data-book="party">Book party makeup</button>
-    </article>
-    <div class="pkg-row">
-      <article class="pkg pkg-small">
-        <div class="pkg-top"><h3>Saree draping</h3><p class="price">&#8377;1,500</p></div>
-        <p>Silk, Kanjeevaram or pre-pleated.</p>
-        <button type="button" class="btn btn-outline" data-book="draping">Book draping</button>
-      </article>
-      <article class="pkg pkg-small">
-        <div class="pkg-top"><h3>Mehendi add-on</h3><p class="price">&#8377;6,000</p></div>
-        <p>Bridal hands and feet, the day before.</p>
-        <button type="button" class="btn btn-outline" data-book="hd" data-addon="mehendi">Add to bridal</button>
-      </article>
-    </div>
-  </div>
-  <p class="fine">Trial session &#8377;2,500, adjusted in your final bill. Travel within Chennai is included for bridal packages.</p>
-</section>
-
-<section id="work" class="section section-tint" aria-labelledby="work-title">
-  <div class="section-head">
-    <p class="eyebrow">Work</p>
-    <h2 id="work-title">Looks by event</h2>
-  </div>
-  <div class="chips" role="group" aria-label="Filter looks by event">
-    <button type="button" class="chip" aria-pressed="true" data-filter="all">All</button>
-    <button type="button" class="chip" aria-pressed="false" data-filter="wedding">Wedding</button>
-    <button type="button" class="chip" aria-pressed="false" data-filter="reception">Reception</button>
-    <button type="button" class="chip" aria-pressed="false" data-filter="engagement">Engagement</button>
-    <button type="button" class="chip" aria-pressed="false" data-filter="mehendi">Mehendi</button>
-  </div>
-  <ul class="gallery" aria-live="polite">
-    <li data-event="wedding"><figure><img src="https://images.unsplash.com/photo-1769500801406-d5abac0429c3?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Bride in a maroon and gold silk saree, photographed outdoors"><figcaption>Wedding, HD</figcaption></figure></li>
-    <li data-event="reception"><figure><img src="https://images.unsplash.com/photo-1762068863020-4ca97ec60cb3?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Reception look with ivory outfit, layered necklace and soft glam"><figcaption>Reception</figcaption></figure></li>
-    <li data-event="wedding"><figure><img src="https://images.unsplash.com/photo-1617633150878-7df1d12a9a57?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Bride in red and gold with a maang tikka and heavy gold jewellery"><figcaption>Wedding, airbrush</figcaption></figure></li>
-    <li data-event="engagement"><figure><img src="https://images.unsplash.com/photo-1756483560049-e7b2208f99a0?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Smiling engagement look with traditional jewellery"><figcaption>Engagement</figcaption></figure></li>
-    <li data-event="mehendi"><figure><img src="https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Close-up of bridal mehendi on both hands"><figcaption>Bridal mehendi</figcaption></figure></li>
-    <li data-event="reception"><figure><img src="https://images.unsplash.com/photo-1756483527259-8017fa38b947?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Reception look in turquoise and gold"><figcaption>Reception</figcaption></figure></li>
-    <li data-event="wedding"><figure><img src="https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Bride in red with gold jewellery and henna on her hands"><figcaption>Wedding, HD</figcaption></figure></li>
-    <li data-event="engagement"><figure><img src="https://images.unsplash.com/photo-1630663124437-382b3831e7d8?w=480&q=70&auto=format" width="600" height="750" loading="lazy" alt="Engagement look with a purple saree and gold jewellery"><figcaption>Engagement</figcaption></figure></li>
-  </ul>
-</section>
-
-<section class="section cta-band" aria-labelledby="cta-title">
-  <h2 id="cta-title">Wedding date fixed?</h2>
-  <p>See which dates are open and hold yours in two minutes.</p>
-  <button type="button" class="btn btn-light" data-book>Check your date</button>
-</section>
-
-<section id="faq" class="section" aria-labelledby="faq-title">
-  <div class="section-head">
-    <p class="eyebrow">Questions</p>
-    <h2 id="faq-title">Before you book</h2>
-  </div>
-  <div class="faq">
-    <details>
-      <summary>Do you come to the venue?</summary>
-      <p>Yes. For bridal packages we come to your venue or home anywhere in Chennai at no extra cost. Outside Chennai, travel and stay are added at cost and agreed before you pay the advance.</p>
-    </details>
-    <details>
-      <summary>Can I do a trial first?</summary>
-      <p>Yes. A trial costs &#8377;2,500 and takes about two hours at the studio. The amount is adjusted in your final bill. You can add it while booking.</p>
-    </details>
-    <details>
-      <summary>How does payment work?</summary>
-      <p>You pay 30% as an advance to block your date. The balance is paid on the day, by UPI, card or cash.</p>
-    </details>
-    <details>
-      <summary>What if I need to cancel or change the date?</summary>
-      <p>Date changes are free if the new date is open and you tell us at least 30 days ahead. The advance is not refunded on cancellation, because that date was held only for you.</p>
-    </details>
-    <details>
-      <summary>What time do you start on the wedding day?</summary>
-      <p>For an early muhurtham we usually start about three hours before. You choose the getting-ready time when you book.</p>
-    </details>
-  </div>
-</section>
-
-<section class="section visit" aria-labelledby="visit-title">
-  <h2 id="visit-title">Studio</h2>
-  <address>2nd Avenue, Anna Nagar, Chennai 600040<br>Open 10 am to 8 pm, Tuesday to Sunday. Wedding-day calls start as early as 4 am.</address>
-</section>
-
-</main>
-
-<footer class="site-foot">
-  <p>Want a site like this for your business? <a href="https://www.instagram.com/i.mtheoneuthink/" rel="noopener" target="_blank">Message Louis on Instagram</a></p>
-</footer>
+<footer class="site-foot" id="site-foot"></footer>
 
 <button type="button" class="wa-fab" id="wa-btn" aria-describedby="wa-note">
-  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
-  <span>WhatsApp</span>
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+  <span class="vh" data-t="wa">WhatsApp</span>
 </button>
 <p class="toast" id="wa-note" role="status" hidden>On your own site this opens your WhatsApp.</p>
 
-<dialog class="book" id="book" aria-labelledby="book-title">
-  <form class="book-form" id="book-form" novalidate>
-    <header class="book-head">
-      <div>
-        <p class="eyebrow" id="book-step-label">Step 1 of 4</p>
-        <h2 id="book-title">Choose your package</h2>
-      </div>
-      <button type="button" class="icon-btn" data-close aria-label="Close booking"><span aria-hidden="true">&times;</span></button>
-    </header>
-    <ol class="progress" aria-label="Booking progress">
-      <li aria-current="step">Package</li><li>Date</li><li>Details</li><li>Advance</li>
-    </ol>
-
-    <div class="book-body">
-      <!-- Step 1 -->
-      <fieldset class="step" data-step="1">
-        <legend class="visually-hidden">Package</legend>
-        <div class="choice-list" id="pkg-choices"></div>
-        <p class="sub-legend">Add-on</p>
-        <label class="check"><input type="checkbox" name="addon" value="mehendi"> <span>Bridal mehendi, hands and feet <b>+&#8377;6,000</b></span></label>
-        <p class="field-error" id="err-pkg" role="alert" hidden>Choose a package to continue.</p>
-      </fieldset>
-
-      <!-- Step 2 -->
-      <fieldset class="step" data-step="2" hidden>
-        <legend class="visually-hidden">Event date</legend>
-        <div class="legend-keys" aria-hidden="true"><span class="key key-open">Open</span><span class="key key-booked">Booked</span><span class="key key-sel">Your date</span></div>
-        <div class="cal" id="book-cal"></div>
-        <p class="picked" id="picked-date" aria-live="polite">No date picked yet.</p>
-        <p class="field-error" id="err-date" role="alert" hidden>Pick an open date to continue.</p>
-        <div class="field">
-          <label for="time">Getting-ready time</label>
-          <select id="time" name="time">
-            <option>Early morning (4 to 7 am)</option>
-            <option>Morning (7 to 11 am)</option>
-            <option>Afternoon</option>
-            <option>Evening</option>
-          </select>
-        </div>
-        <label class="check"><input type="checkbox" name="trial" id="trial"> <span>Add a trial before the day <b>&#8377;2,500, adjusted in final bill</b></span></label>
-      </fieldset>
-
-      <!-- Step 3 -->
-      <fieldset class="step" data-step="3" hidden>
-        <legend class="visually-hidden">Your details</legend>
-        <div class="field">
-          <label for="name">Bride's name</label>
-          <input id="name" name="name" autocomplete="name" required maxlength="60" aria-describedby="err-name">
-          <p class="field-error" id="err-name" hidden>Enter a name.</p>
-        </div>
-        <div class="field">
-          <label for="phone">Phone number</label>
-          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required
-            pattern="(\+?91 ?)?[6-9][0-9]{4} ?[0-9]{5}" aria-describedby="phone-help err-phone">
-          <p class="help" id="phone-help">10-digit mobile number. We confirm on this number.</p>
-          <p class="field-error" id="err-phone" hidden>Enter a 10-digit Indian mobile number.</p>
-        </div>
-        <div class="field">
-          <label for="venue">Venue or area <span class="opt">(optional)</span></label>
-          <input id="venue" name="venue" autocomplete="address-level3" maxlength="80" placeholder="e.g. Kilpauk, or our studio">
-        </div>
-      </fieldset>
-
-      <!-- Step 4 -->
-      <fieldset class="step" data-step="4" hidden>
-        <legend class="visually-hidden">Pay advance</legend>
-        <dl class="summary" id="summary"></dl>
-        <p class="demo-note demo-pay"><strong>Demo:</strong> no payment is taken. On your own site this is a real UPI or card payment.</p>
-        <p class="sub-legend" id="pay-legend">Pay advance by</p>
-        <div class="pay-methods" role="radiogroup" aria-labelledby="pay-legend">
-          <label class="pay"><input type="radio" name="pay" value="UPI" checked> <span><b>UPI</b><small>GPay, PhonePe, Paytm or any UPI app</small></span></label>
-          <label class="pay"><input type="radio" name="pay" value="Card"> <span><b>Debit or credit card</b><small>Visa, Mastercard, RuPay</small></span></label>
-        </div>
-      </fieldset>
-
-      <!-- Done -->
-      <section class="step done" data-step="5" hidden aria-labelledby="done-title">
-        <div class="done-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-        </div>
-        <h3 id="done-title" tabindex="-1">Your date is blocked</h3>
-        <p id="done-text"></p>
-        <dl class="summary" id="done-summary"></dl>
-        <p class="demo-note">Demo booking saved in this browser only. Nothing was charged and no message was sent.</p>
-        <a class="btn btn-primary" href="owner.html">See it in the owner's view</a>
-      </section>
-    </div>
-
-    <footer class="book-foot" id="book-foot">
-      <button type="button" class="btn btn-ghost" id="back">Back</button>
-      <button type="submit" class="btn btn-primary" id="next">Continue</button>
-    </footer>
-  </form>
-</dialog>
-
 <script src="shared.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
+<link rel="stylesheet" href="../_shared/demo-kit.css">
+<script src="../_shared/demo-kit.js" defer data-business="Ilavam Bridal Studio" data-trade="makeup artists and salons" data-view="customer" data-customer="index.html" data-owner="owner.html" data-try="Pick a package and a date, then pay the advance"></script>
 </body>
 </html>
