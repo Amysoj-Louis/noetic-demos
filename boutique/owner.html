@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owner's view | Rangsaaz Atelier (demo)</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b0e10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="owner">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demobar" role="note">
+  <span>Demo website by Noetic Laboratories. Rangsaaz Atelier is a sample business.</span>
+  <a href="index.html">See the customer site</a>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Rangsaaz Atelier customer site"><b>Rangsaaz</b><span>Owner's view</span></a>
+    <span class="small muted" id="todayLbl"></span>
+  </div>
+</header>
+
+<main id="main" class="wrap" style="padding-top:18px;padding-bottom:40px">
+  <h1 style="font-size:2.1rem">Good day. Here is your shop.</h1>
+  <p class="muted small">Orders and bookings from the website land here. Anything you place on the <a href="index.html">customer site</a> in this browser shows up too, marked "You".</p>
+  <div class="stats" id="stats"></div>
+
+  <div class="otabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="t-orders" aria-controls="p-orders" aria-selected="true">Orders</button>
+    <button role="tab" id="t-rentals" aria-controls="p-rentals" aria-selected="false" tabindex="-1">Rentals calendar</button>
+    <button role="tab" id="t-payments" aria-controls="p-payments" aria-selected="false" tabindex="-1">Payments</button>
+    <button role="tab" id="t-enq" aria-controls="p-enq" aria-selected="false" tabindex="-1">Stitching enquiries</button>
+  </div>
+  <section role="tabpanel" id="p-orders" aria-labelledby="t-orders"></section>
+  <section role="tabpanel" id="p-rentals" aria-labelledby="t-rentals" hidden></section>
+  <section role="tabpanel" id="p-payments" aria-labelledby="t-payments" hidden></section>
+  <section role="tabpanel" id="p-enq" aria-labelledby="t-enq" hidden></section>
+  <p class="small muted" style="margin-top:24px">Demo data. <button class="link-btn" id="resetBtn" type="button">Clear what I placed in this browser</button></p>
+</main>
+
+<footer class="site-foot" style="padding-bottom:36px">
+  <div class="wrap">
+    <p class="cta">Want a site like this for your business? <a href="https://www.instagram.com/i.mtheoneuthink/" target="_blank" rel="noopener">Message Louis on Instagram</a></p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="owner.js"></script>
+</body>
+</html>

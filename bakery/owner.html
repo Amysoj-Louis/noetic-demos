@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orders | Thenmozhi's Oven owner view (sample)</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a1c14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="owner">
+<div class="demo-bar" role="note">
+  <span>Demo website by Noetic Laboratories. Thenmozhi's Oven is a sample business.</span>
+  <a href="index.html">See the customer site</a>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Thenmozhi's Oven<small>Owner's view</small></a>
+    <nav class="nav" aria-label="Owner">
+      <a href="#capacity">Capacity</a>
+      <a href="#orders">Orders</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="owner-head">
+    <h1 id="greet" style="font-size:clamp(1.7rem,7vw,2.4rem)">Good morning, Thenmozhi</h1>
+    <p class="muted" id="today-line" style="margin:0"></p>
+    <div class="stats" id="stats"></div>
+    <div class="demo-note" role="note">
+      <span>Every order from the website lands here with flavour, weight, message, slot and payment. No more collecting details one message at a time.</span>
+    </div>
+  </div>
+
+  <section id="capacity" aria-labelledby="cap-title" style="padding:1.5rem 0 .5rem">
+    <h2 id="cap-title" style="font-size:1.4rem">Cakes per day</h2>
+    <p class="muted small" id="cap-note"></p>
+    <div class="panel"><div class="capacity" id="cap"></div></div>
+  </section>
+
+  <section id="orders" aria-labelledby="orders-title" style="padding-top:.5rem">
+    <h2 id="orders-title" class="visually-hidden">Orders</h2>
+    <div class="tabs" role="tablist" aria-label="Orders">
+      <button type="button" role="tab" id="tab-today" aria-selected="true" aria-controls="panel-today">Today</button>
+      <button type="button" role="tab" id="tab-up" aria-selected="false" aria-controls="panel-up" tabindex="-1">Upcoming</button>
+    </div>
+    <div id="panel-today" role="tabpanel" aria-labelledby="tab-today"></div>
+    <div id="panel-up" role="tabpanel" aria-labelledby="tab-up" hidden></div>
+    <p style="margin-top:1.5rem"><button type="button" class="btn btn-ghost btn-sm" id="reset">Reset demo orders</button></p>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="brand">Thenmozhi's Oven</p>
+    <p class="small">This is the private page only the baker sees. Customers never see it.</p>
+    <p class="cta">Want a site like this for your business? <a href="https://www.instagram.com/i.mtheoneuthink/" rel="noopener" target="_blank">Message Louis on Instagram</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="owner.js"></script>
+</body>
+</html>

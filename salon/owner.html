@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Owner's view: Ilavam Bridal Studio (demo)</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5a1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="owner">
+
+<div class="demo-bar" role="note">
+  <p>Demo website by Noetic Laboratories. Ilavam Bridal Studio is a sample business.</p>
+  <a href="index.html">See the customer site</a>
+</div>
+
+<header class="site-head owner-head">
+  <a class="brand" href="index.html" aria-label="Ilavam Bridal Studio, customer site">
+    <span class="brand-mark" aria-hidden="true">I</span>
+    <span class="brand-name">Ilavam<small>Owner's view</small></span>
+  </a>
+  <p class="owner-date" id="owner-date"></p>
+</header>
+
+<main class="owner-main">
+  <section aria-labelledby="ov-title" class="owner-intro">
+    <h1 id="ov-title">Bookings</h1>
+    <p>Every booking made on your site lands here with the advance already paid. Nothing to chase in DMs.</p>
+  </section>
+
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><p class="stat-n" id="st-count">0</p><p class="stat-l">Upcoming bookings</p></div>
+    <div class="stat"><p class="stat-n" id="st-adv">0</p><p class="stat-l">Advances received</p></div>
+    <div class="stat"><p class="stat-n" id="st-bal">0</p><p class="stat-l">Balance due on event days</p></div>
+    <div class="stat"><p class="stat-n" id="st-pend">0</p><p class="stat-l">Awaiting advance</p></div>
+  </section>
+
+  <div class="owner-grid">
+    <section class="panel" aria-labelledby="list-title">
+      <div class="panel-head">
+        <h2 id="list-title">Incoming bookings</h2>
+        <div class="seg" role="group" aria-label="Filter bookings">
+          <button type="button" aria-pressed="true" data-f="all">All</button>
+          <button type="button" aria-pressed="false" data-f="pending">Awaiting advance</button>
+        </div>
+      </div>
+      <ul class="bk-list" id="bk-list"></ul>
+    </section>
+
+    <section class="panel" aria-labelledby="cal-title">
+      <div class="panel-head">
+        <h2 id="cal-title">Booked dates</h2>
+      </div>
+      <div class="legend-keys" aria-hidden="true"><span class="key key-booked">Booked</span><span class="key key-blocked">Blocked by you</span><span class="key key-open">Open</span></div>
+      <div class="cal cal-owner" id="owner-cal"></div>
+      <p class="help" id="cal-help">Tap an open date to block it (leave, personal day). Tap it again to open it. Customers see a blocked date as taken straight away.</p>
+      <p class="picked" id="cal-status" role="status"></p>
+    </section>
+  </div>
+
+  <p class="demo-note owner-note"><strong>Demo:</strong> sample rows plus any booking you made on the customer site in this browser. <button type="button" class="link-btn" id="reset">Clear my demo bookings</button></p>
+</main>
+
+<footer class="site-foot">
+  <p>Want a site like this for your business? <a href="https://www.instagram.com/i.mtheoneuthink/" rel="noopener" target="_blank">Message Louis on Instagram</a></p>
+</footer>
+
+<script src="shared.js"></script>
+<script src="owner.js"></script>
+</body>
+</html>
